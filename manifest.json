@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Java Hit Animation",
+    "description": "Java-style hitting animation for every item",
+    "uuid": "7c29b5a1-3e84-4d62-9f10-8a6c2b5e7101",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "9d31c6f2-5a47-4e80-b123-7f8a2d6c9045",
+      "version": [1, 0, 0]
+    }
+  ]
+}
